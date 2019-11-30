@@ -1,0 +1,1 @@
+The code in this repository is for controlling the lights outside of the Math and CS lounge in Winter Hall.
